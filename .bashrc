@@ -115,5 +115,4 @@ if ! shopt -oq posix; then
     . /etc/bash_completion
   fi
 fi
-alias cfg='/usr/bin/git --git-dir=/home/gsnet/.cfg --work-tree=/home/gsnet'
 export GPG_TTY=$(tty)
