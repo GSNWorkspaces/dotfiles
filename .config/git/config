@@ -1,0 +1,7 @@
+[alias]
+  ll = config --list --local
+  gs = status --short --branch
+  gb = branch -vv
+  gr = restore --staged
+  gd = diff --cached
+  gl = log --decorate --oneline --graph --all
