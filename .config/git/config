@@ -5,3 +5,5 @@
   gr = restore --staged
   gd = diff --cached
   gl = log --decorate --oneline --graph --all
+  sl = shortlog -sne
+  co = checkout
